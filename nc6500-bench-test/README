@@ -1,0 +1,3 @@
+Bench test images for the office NC6500 Link only, 10 Dec 2026.
+Never announce this folder to a unit in the field: a unit takes any higher version announced to it with an address.
+nc6500-v0.4.1.bin: version 0.4.1-test, sha256 c3f030ad08730ac0756caad14dad8ded7b278da284b1c9067083a62ce8d1ec6d.
